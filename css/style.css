@@ -94,7 +94,8 @@ body {
 
 .stop:hover,
 .cont:hover,
-.add:hover {
+.add:hover,
+.text:hover {
     color: white;
     border: 5px black solid;
     background-color: black;
